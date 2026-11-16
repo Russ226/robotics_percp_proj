@@ -54,3 +54,9 @@ Thumbs.db
 .env
 
 maps/*
+video_bags/*
+*.txt
+calib/*
+calib_bag/*
+*.pt
+*.mp4
