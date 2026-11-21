@@ -1,0 +1,61 @@
+%YAML:1.0
+
+# Monocular settings tuned for the recorded phone bags (video_bags/runN).
+# The phone footage is soft (median Laplacian variance ~108, 45% of frames
+# below 100) and the scene is a low-texture room, so the stock Phone.yaml
+# (imageScale 0.5, iniThFAST 15) extracts too few reliable corners and
+# monocular init produces a weak map that immediately loses tracking.
+#
+# Changes vs Phone.yaml:
+#   imageScale 0.5 -> 1.0   process full 640x480 (4x pixels -> far better
+#                           features on soft images; intrinsics used as-is)
+#   iniThFAST  15  -> 7     accept weaker corners (helps blur/low texture)
+#   minThFAST  5   -> 3
+#   nFeatures  2000 -> 2500
+# Pair with a slower bag rate (rate:=0.5) so the node keeps up at full res.
+
+#--------------------------------------------------------------------------------------------
+# Camera Parameters
+#--------------------------------------------------------------------------------------------
+Camera.type: "PinHole"
+
+Camera.fx: 559.501029
+Camera.fy: 561.370460
+Camera.cx: 341.930182
+Camera.cy: 228.287014
+Camera.k1: 0.015822
+Camera.k2: -0.015149
+Camera.p1: 0.002398
+Camera.p2: 0.005529
+Camera.k3: 0.0
+
+Camera.width: 640
+Camera.height: 480
+Camera.fps: 15.0
+Camera.RGB: 0
+
+# Full resolution (was 0.5)
+Camera.imageScale: 1.0
+
+#--------------------------------------------------------------------------------------------
+# ORB Parameters
+#--------------------------------------------------------------------------------------------
+ORBextractor.nFeatures: 2500
+ORBextractor.scaleFactor: 1.2
+ORBextractor.nLevels: 8
+ORBextractor.iniThFAST: 7
+ORBextractor.minThFAST: 3
+
+#--------------------------------------------------------------------------------------------
+# Viewer Parameters
+#--------------------------------------------------------------------------------------------
+Viewer.KeyFrameSize: 0.05
+Viewer.KeyFrameLineWidth: 1
+Viewer.GraphLineWidth: 0.9
+Viewer.PointSize: 2
+Viewer.CameraSize: 0.08
+Viewer.CameraLineWidth: 3
+Viewer.ViewpointX: 0
+Viewer.ViewpointY: -0.7
+Viewer.ViewpointZ: -3.5
+Viewer.ViewpointF: 500

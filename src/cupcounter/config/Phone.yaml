@@ -1,0 +1,65 @@
+%YAML:1.0
+
+# Monocular settings for the mobile_sensor (phone) bridge.
+# Intrinsics mirror what the bridge publishes on /camera/camera_info
+# (fx=640, fy=480, cx=320, cy=240 @ 640x480, no distortion).
+# NOTE: these are placeholder intrinsics from the phone bridge - for
+# accurate scale/geometry, calibrate your phone camera and update them.
+
+#--------------------------------------------------------------------------------------------
+# Map Parameters:
+#--------------------------------------------------------------------------------------------
+# System.LoadAtlasFromFile: "phone_map_2026-10-26_19-00-59"
+
+#--------------------------------------------------------------------------------------------
+# Camera Parameters
+#--------------------------------------------------------------------------------------------
+Camera.type: "PinHole"
+
+Camera.fx: 559.501029
+Camera.fy: 561.370460
+Camera.cx: 341.930182
+Camera.cy: 228.287014
+Camera.k1: 0.015822
+Camera.k2: -0.015149
+Camera.p1: 0.002398
+Camera.p2: 0.005529
+Camera.k3: 0.0
+
+
+
+# Camera resolution (matches bridge output)
+Camera.width: 640
+Camera.height: 480
+
+# Phone bridge streams up to 30 fps (typically ~15 fps in practice)
+Camera.fps: 15.0
+
+# Relay decodes JPEG to BGR
+Camera.RGB: 0
+
+# Process at half resolution - faster and more robust on laptop CPU
+Camera.imageScale: 0.5
+
+#--------------------------------------------------------------------------------------------
+# ORB Parameters
+#--------------------------------------------------------------------------------------------
+ORBextractor.nFeatures: 2000
+ORBextractor.scaleFactor: 1.2
+ORBextractor.nLevels: 8
+ORBextractor.iniThFAST: 15
+ORBextractor.minThFAST: 5
+
+#--------------------------------------------------------------------------------------------
+# Viewer Parameters
+#--------------------------------------------------------------------------------------------
+Viewer.KeyFrameSize: 0.05
+Viewer.KeyFrameLineWidth: 1
+Viewer.GraphLineWidth: 0.9
+Viewer.PointSize: 2
+Viewer.CameraSize: 0.08
+Viewer.CameraLineWidth: 3
+Viewer.ViewpointX: 0
+Viewer.ViewpointY: -0.7
+Viewer.ViewpointZ: -3.5
+Viewer.ViewpointF: 500
