@@ -1,0 +1,20 @@
+{
+  "keyframes": ["extractor/run33_keyframes"],
+  "model": "yolov8n.pt",
+  "class_name": "cup",
+  "conf": 0.25,
+  "iou": 0.5,
+  "imgsz": 640,
+  "device": null,
+  "poses": null,
+  "calib": "phone_calib.yaml",
+  "method": "both",
+  "assoc_px": 50.0,
+  "min_angle": 4.0,
+  "merge_dist": 0.3,
+  "min_views": 2,
+  "track_iou": 0.3,
+  "max_age": 5,
+  "out": "/home/russ/mobile_ros2/extractor/run_results4/",
+  "save_annotated": false
+}

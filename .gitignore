@@ -29,7 +29,7 @@ log/
 *.tmp
 *.temp
 
-
+venv/*
 # Compiled JavaScript
 *.js.map
 dist/
@@ -52,7 +52,7 @@ Thumbs.db
 
 # Environment variables
 .env
-
+extractor/run*
 maps/*
 video_bags/*
 *.txt
@@ -60,3 +60,11 @@ calib/*
 calib_bag/*
 *.pt
 *.mp4
+extractor/__pycache__/*
+dense_counter/frames/*
+run
+dense_counter/run_results*/*
+tracker_runs/*
+src/cupcounter/launch/__pycache__/*
+src/cupcounter/scripts/__pycache__/*
+extractor/__pycache__/*

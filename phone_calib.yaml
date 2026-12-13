@@ -1,0 +1,12 @@
+# calibrated from calib_bag (board 9x7, square 0.025 m)
+Camera.fx: 559.501029
+Camera.fy: 561.370460
+Camera.cx: 341.930182
+Camera.cy: 228.287014
+Camera.k1: 0.015822
+Camera.k2: -0.015149
+Camera.p1: 0.002398
+Camera.p2: 0.005529
+Camera.k3: 0.0
+Camera.width: 640
+Camera.height: 480

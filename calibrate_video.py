@@ -1,8 +1,6 @@
-
 import argparse
 import glob
 import os
-import shutil
 import sys
 
 import cv2
