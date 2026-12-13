@@ -1,0 +1,6 @@
+[submodule "src/orb_slam3_ros2"]
+	path = src/orb_slam3_ros2
+	url = https://gitlab.com/akbedaka/orb_slam3_ros2.git
+[submodule "src/mobile_sensor"]
+	path = src/mobile_sensor
+	url = https://github.com/VedantC2307/ros2-mobile-sensor-bridge.git
